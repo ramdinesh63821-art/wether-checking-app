@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Golden Sun behind cloud -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M44,38 A12,12 0 1,0 68,38 A12,12 0 1,0 44,38 Z" />
+    <!-- Sun rays -->
+    <path
+        android:strokeColor="#FFE082"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M56,22 L56,17 M56,54 L56,59 M40,38 L35,38 M72,38 L77,38 M44.7,26.7 L41.2,23.2 M67.3,49.3 L70.8,52.8 M44.7,49.3 L41.2,52.8 M67.3,26.7 L70.8,23.2" />
+    <!-- Fluffy Front Cloud -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,68 C73.97,68 78,63.97 78,59 C78,54.34 74.46,50.51 69.93,50.05 C68.95,43.23 63.09,38 56,38 C49.63,38 44.25,42.23 42.61,48.09 C41.6,47.71 40.5,47.5 39.35,47.5 C34.19,47.5 30,51.69 30,56.85 C30,62.01 34.19,66.2 39.35,66.2 C40,66.2 41,66.1 42,66 L69,68 Z" />
+    <!-- Subtle Rain Drops -->
+    <path
+        android:strokeColor="#80D8FF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M44,74 L42,78 M54,74 L52,78 M64,74 L62,78" />
+</vector>

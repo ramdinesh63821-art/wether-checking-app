@@ -1,0 +1,6 @@
+{
+  "name": "Weather Tracker",
+  "description": "Real-time weather tracking application with live forecasts, hourly and 7-day forecasts, location search, favorites, history records, charts, and user profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
